@@ -3,11 +3,9 @@ title: "Project"
 weight: 10
 ---
 
-> Placeholder section. Complete each page as your project develops.
-
-- [Overview](overview/index.md)
-- [Research Question](research-question/index.md)
-- [State of the Art](state-of-the-art/index.md)
-- [Methodology](methodology/index.md)
-- [Final Outcome](final-outcome/index.md)
-- [References](references/index.md)
+- [Contexte et objectifs](overview/index.md)
+- [Question de recherche](research-question/index.md)
+- [Choix du plan expérimental](state-of-the-art/index.md)
+- [Méthode de caractérisation](methodology/index.md)
+- [Bilan du projet](final-outcome/index.md)
+- [Références](references/index.md)

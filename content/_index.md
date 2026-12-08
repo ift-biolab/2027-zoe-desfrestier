@@ -2,24 +2,20 @@
 title: "Home"
 ---
 
-> Placeholder student site. Replace prompts with your own documented work in English or French.
+## Production de cellulose bactérienne par le kombucha
 
-## Student and project
+Le projet étudie l'effet de trois facteurs de formulation sur la pellicule de kombucha. Le journal suit le passage de la question de recherche à l'analyse des premiers essais et à la préparation d'un plan de mélanges.
 
-| Field | Value |
+| | |
 |---|---|
-| Student or team | Zoé Desfrestier |
-| Academic year | 2026–2027 |
-| Level | A4 |
+| Étudiante | Zoé Desfrestier |
+| Année | 2026–2027 |
+| Niveau | A4 |
 | Programme | DBLT Elective |
-| Focus | Biomaterials |
-| Supervisor | Vivien Roussel |
-| Current status | en cours |
+| Domaine | Biomatériaux |
+| Encadrant | Vivien Roussel |
+| État | En cours |
 
-## Documentation
-
-- [Project](project/_index.md): context, research question, methods, final outcome and references.
-- [Experiments](experiments/_index.md): one page per experiment, with its images alongside it.
-- [Notebook](notebook/_index.md): chronological entries, beginning with Week 01.
-
-This site and its repository are public. Do not upload sensitive or restricted material.
+- [Projet](project/_index.md) — question, méthode et références.
+- [Expériences](experiments/_index.md) — plan et résultats.
+- [Carnet](notebook/_index.md) — observations et décisions.
