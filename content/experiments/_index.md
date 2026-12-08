@@ -3,6 +3,5 @@ title: "Experiments"
 weight: 20
 ---
 
-> Placeholder section. Copy the example folder for each new experiment.
-
-[Experiment 01](experiment-01/index.md) provides the structure. It contains no laboratory instructions or results.
+- [Plan factoriel et caractérisation](experiment-01/index.md) — résultats des huit conditions.
+- [Plan de mélanges](experiment-02/index.md) — proposition pour la prochaine campagne.

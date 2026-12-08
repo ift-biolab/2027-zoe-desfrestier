@@ -3,7 +3,6 @@ title: "Notebook"
 weight: 30
 ---
 
-> Placeholder chronological notebook. Keep weekly entries inside this section.
-
-- [Week 01](week-01/index.md)
-- [Week 02](week-02/index.md)
+- [Semaine du 2 novembre](week-01/index.md) — plan factoriel et premières mesures.
+- [Semaine du 9 novembre](week-02/index.md) — différences de hauteur.
+- [Relevés du 20 et du 21 novembre](week-03/index.md) — état des pellicules et rapprochement avec les pesées.

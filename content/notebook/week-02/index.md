@@ -1,31 +1,8 @@
 ---
-title: "Week 02"
+title: "Week 02 · Hauteur humide"
 weight: 20
 ---
 
-> Placeholder notebook entry. Replace these prompts with your own dated work.
+Le 12 novembre, T1 présente la plus grande hauteur humide (10 mm), suivi du témoin (8 mm). T4 et T6 sont notés à 0 mm. Ces relevés donnent un point de comparaison sur les huit conditions.
 
-## Objectives for the week
-
-- Objective
-
-## Work completed
-
-Describe what was done, with dates where useful.
-
-## Decisions
-
-Record decisions and their reasons.
-
-## Evidence
-
-Add photographs, measurements, sketches or links.
-
-## Problems
-
-Record failures, delays and unresolved questions.
-
-## Next week
-
-- Action
-
+L'aire de la pellicule et la hauteur en plusieurs points restent à relever systématiquement. Une photographie avec échelle et identifiant permettrait de contrôler la surface mesurée et de comparer la morphologie.
